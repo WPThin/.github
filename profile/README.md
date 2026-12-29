@@ -33,8 +33,22 @@ Percentages are rounded. A single miss can happen after a cache expires or gets 
 
 ## Cite our research
 
-If you use a figure or chart, please credit WPThin and link to the original study so readers can check the sample and method.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25747699.svg)](https://doi.org/10.5281/zenodo.25747699)
 
-> WPThin (2026). [WordPress Page Caching: What 1 Million Websites Reveal](https://wpthin.com/studies/wordpress-page-caching/).
+The aggregate dataset, research methodology, charts and research report are publicly available on Zenodo.
+
+### Original study
+
+WPThin (2026). [WordPress Page Caching: What 1 Million Websites Reveal](https://wpthin.com/studies/wordpress-page-caching/).
+
+### Research dataset
+
+WPThin (2026). *WordPress Page Caching: What 1 Million Websites Reveal — Aggregate Dataset* (Version 1.0.0). Zenodo.
+
+- [Download dataset and research PDF](https://zenodo.org/records/25747699)
+- [DOI: 10.5281/zenodo.25747699](https://doi.org/10.5281/zenodo.25747699)
+- [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
+
+If you use our findings, figures or charts, please credit WPThin and link to the original study.
 
 Questions or corrections? [Contact WPThin](https://wpthin.com/contact/).
